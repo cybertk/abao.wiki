@@ -6,3 +6,6 @@
 
 ##Next Up...
 * Create a `--server` argument to replace the current required command-line parameter [defaults to RAML-specified `baseUri` parameter]
+
+##Notes
+If your RAML references external JSON schema files, the `--schemas` argument will be needed to preload them.

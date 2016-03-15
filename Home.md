@@ -7,25 +7,25 @@
 
 ##SIGNIFICANT USER-VISIBLE CHANGE
 With **beta5** release, a `--server` argument replaced the old required command-line parameter.
-Assuming your web service (a.k.a., endpoint) is running at `http://localhost:8080`:
+Below the former variable specifies your RAML, and the latter your API endpoint (a.k.a., web service)
+
+```bash
+$ RAML="webservice.raml"
+$ ENDPOINT="http://localhost:8080"
+```
 
 If using current version (**beta5**) and RAML-specified `baseUri` property matches endpoint:
 ```bash
-$ RAML="webservice.raml"
 $ abao ${RAML}
 ```
 
 If using current version (**beta5**), but *without* matching RAML-specified `baseUri` property:
 ```bash
-$ RAML="webservice.raml"
-$ ENDPOINT="http://localhost:8080"
 $ abao ${RAML} --server ${ENDPOINT}
 ```
 
 If using an *older* version of **abao**:
 ```bash
-$ RAML="webservice.raml"
-$ ENDPOINT="http://localhost:8080"
 $ abao ${RAML} ${ENDPOINT}
 ```
 

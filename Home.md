@@ -29,6 +29,11 @@ If using an *older* version of **abao**:
 $ abao ${RAML} ${ENDPOINT}
 ```
 
+##How To Determine Which Version Is Installed
+```bash
+$ abao --version
+```
+
 ##Next Up...
 * Generate skeleton hooks file from RAML (#77)
 

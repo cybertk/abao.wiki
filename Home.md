@@ -7,7 +7,7 @@
 
 ##Significant User-Visible Change
 With **beta5** release, a `--server` argument replaced the old required command-line parameter.
-Below the former variable specifies your RAML, and the latter your API endpoint (a.k.a., web service)
+Below the former variable specifies your RAML file, and the latter your API endpoint (a.k.a., web service)
 
 ```bash
 $ RAML="webservice.raml"

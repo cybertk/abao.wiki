@@ -27,7 +27,7 @@ Each Test Case has a standard test in the process of before and after hook. The 
 1. Run abao and see failed tests result
 
 ```
-abao api.raml http://localhost:5058
+abao api.raml --server http://localhost:5058
 ```
 
 ### Make it Green
@@ -44,7 +44,7 @@ Add a Travis dotfile to .travis.yml with:
 
 ```
 language: node_js
-script: abao api.raml http://localhost:5058
+script: abao api.raml --server http://localhost:5058
 services:
 - mongodb
 before_script:

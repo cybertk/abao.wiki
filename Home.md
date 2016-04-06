@@ -1,9 +1,10 @@
 #Welcome to the **abao** wiki!
 
 ##News
-* [2016-03-12] New pre-release (1.4b5) now available!
-* [2016-02-26] New pre-release (1.4b4) now available!
-* [2016-02-19] New pre-release (1.4b3) now available!
+* [2016-04-06] New pre-release (v0.4.0-beta.7) now available!
+* [2016-03-12] New pre-release (v0.4.0-beta.5) now available!
+* [2016-02-26] New pre-release (v0.4.0-beta.4) now available!
+* [2016-02-19] New pre-release (v0.4.0-beta.3) now available!
 
 ##Significant User-Visible Change
 With **beta5** release, a `--server` argument replaced the old required command-line parameter.

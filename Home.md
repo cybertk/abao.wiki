@@ -35,8 +35,18 @@ $ abao ${RAML} ${ENDPOINT}
 $ abao --version
 ```
 
-##Next Up...
-* Generate skeleton hooks file from RAML (#77)
+##Generate Skeleton Hooksfile
+```bash
+$ HOOKS="test_webservice_hooks.js"
+$ abao ${RAML} --generate-hooks > ${HOOKS}
+```
+
+Edit the skeleton hooksfile to add your validation logic.
+Then have **abao** make use of it to setup each request and validate the response.
+```bash
+$ abao ${RAML} --hooks=${HOOKS}
+```
+
 
 ##Notes
 If your RAML references external JSON schema files, the `--schemas` argument will be needed to preload them.

@@ -41,8 +41,9 @@ $ HOOKS="test_webservice_hooks.js"
 $ abao ${RAML} --generate-hooks > ${HOOKS}
 ```
 
-Edit the skeleton hooksfile to add your validation logic.
-Then have **abao** make use of it to setup each request and validate the response.
+**Edit the skeleton hooksfile to setup each request and validate the response.**
+
+Then have **abao** invoke your path-specific logic as part of its validation.
 ```bash
 $ abao ${RAML} --hooks=${HOOKS}
 ```
